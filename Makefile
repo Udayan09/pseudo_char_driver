@@ -1,4 +1,4 @@
-obj-m := hellowork.o
+obj-m := main.o
 
 ARCH=arm
 CROSS_COMPILE=arm-none-linux-gnueabihf-
